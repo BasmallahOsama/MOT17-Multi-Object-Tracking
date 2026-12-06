@@ -1,0 +1,29 @@
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# Dataset
+MOT17/
+
+# Large generated outputs
+outputs/detections/
+outputs/tracks/
+outputs/videos/
+outputs/videos_browser/
+
+# Keep metrics and plots
+!outputs/metrics/
+!outputs/plots/
+
+# Temporary files
+*.log
+.DS_Store
+
+# Model weights
+*.pt
